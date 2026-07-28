@@ -1,0 +1,13 @@
+# Excel temporary / lock files
+~$*.xlsm
+~$*.xlsx
+~$*.xla
+*.tmp
+
+# Third-party textbook add-in (not redistributed)
+BCNNvba.xla
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
